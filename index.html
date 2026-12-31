@@ -77,33 +77,33 @@
   }
   .icon-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--ink); }
 
-  .hero-header { text-align: center; margin-top: 2px; }
+  .hero-header { text-align: center; margin: 6px 0 2px; }
   .title-badge {
     display: inline-block;
     background: linear-gradient(135deg, #2B1E16 0%, #522075 100%);
-    color: #FFD166; font-size: 11px; font-weight: 900; letter-spacing: 0.6px;
-    padding: 3px 12px; border-radius: 999px; border: 2px solid #FFD166;
-    box-shadow: 0 2px 0 var(--ink); margin-bottom: 4px;
+    color: #FFD166; font-size: 12px; font-weight: 900; letter-spacing: 0.8px;
+    padding: 4px 14px; border-radius: 999px; border: 2px solid #FFD166;
+    box-shadow: 0 2px 0 var(--ink); margin-bottom: 10px;
   }
   .game-title {
-    margin: 0; font-size: 32px; font-weight: 900; letter-spacing: 1px;
+    margin: 0 0 10px; font-size: 42px; font-weight: 900; letter-spacing: 3px;
     color: #FF4D4F;
-    text-shadow: -2px -2px 0 #2B1E16, 2px -2px 0 #2B1E16, -2px 2px 0 #2B1E16, 2px 2px 0 #2B1E16, 0 5px 0 #2B1E16;
-    line-height: 1.1;
+    text-shadow: -2.5px -2.5px 0 #2B1E16, 2.5px -2.5px 0 #2B1E16, -2.5px 2.5px 0 #2B1E16, 2.5px 2.5px 0 #2B1E16, 0 5px 0 #2B1E16;
+    line-height: 1.12;
   }
-  .game-sub { margin: 4px 0 0; font-size: 11.5px; font-weight: 800; color: #5C4033; }
+  .game-sub { margin: 0; font-size: 12.5px; font-weight: 800; letter-spacing: 0.4px; color: #5C4033; }
 
   /* Cover Hero Card with Tan Pro + "毕竟我们是对手" Devil Whisper Hook! */
   .cover-card {
-    margin: 10px auto 12px;
-    width: 100%; max-width: 376px; height: 252px;
+    margin: 8px auto 10px;
+    width: 100%; max-width: 376px; height: 242px;
     border-radius: 24px; border: 3.5px solid var(--ink);
     box-shadow: 0 7px 0 var(--ink);
     overflow: hidden;
     background: radial-gradient(circle at 30% 45%, #FFE066 0%, #FF6B6B 52%, #4A1C6B 100%);
     position: relative;
-    display: flex; align-items: flex-end; justify-content: space-between;
-    padding: 14px 15px 0 8px;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 6px;
+    padding: 12px 13px 0 4px;
   }
   .cover-rays {
     position: absolute; inset: -40px;
@@ -114,10 +114,10 @@
   @keyframes spinRays { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
   .cover-char {
     position: relative; z-index: 2;
-    height: 236px; width: auto;
+    height: 218px; width: auto; flex-shrink: 0;
     filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
     animation: heroFloat 2.6s ease-in-out infinite;
-    margin-bottom: -8px;
+    margin: 0 0 -8px -6px;
   }
   @keyframes heroFloat {
     0%, 100% { transform: translateY(0px); }
@@ -125,14 +125,14 @@
   }
   .cover-whisper-col {
     position: relative; z-index: 3;
-    flex: 1; align-self: center;
+    flex: 1; min-width: 0; align-self: center;
     display: flex; flex-direction: column; align-items: flex-end; gap: 9px;
-    padding-bottom: 10px;
+    padding-bottom: 8px;
   }
   .whisper-bubble {
     background: #FFFDF7; color: var(--ink);
     border: 3px solid var(--ink); border-radius: 16px;
-    padding: 11px 13px;
+    padding: 11px 11px;
     box-shadow: 0 4px 0 var(--ink);
     position: relative; text-align: left;
     width: 100%;
@@ -149,13 +149,15 @@
   }
   .w-tag {
     display: inline-block; background: #2B1E16; color: #FFD166;
-    font-size: 10px; font-weight: 900; padding: 2px 8px; border-radius: 999px; margin-bottom: 5px;
+    font-size: 10.5px; font-weight: 900; padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
   }
   .w-main {
-    font-size: 18px; font-weight: 900; color: #D90429; line-height: 1.25;
+    font-size: 16px; font-weight: 900; color: #D90429; line-height: 1.25;
+    white-space: nowrap; letter-spacing: -0.2px;
   }
   .w-sub {
-    font-size: 12.5px; font-weight: 800; color: #5C4033; margin-top: 5px; line-height: 1.4;
+    font-size: 11.8px; font-weight: 800; color: #5C4033; margin-top: 6px; line-height: 1.5;
+    white-space: nowrap;
   }
   .pro-card-pill {
     background: linear-gradient(90deg, #FFD166, #FFA94D);
@@ -839,11 +841,11 @@
     {
       id: 'dumbbell', name: '20KG哑铃', shortName: '哑铃', emoji: '💪', muscle: '麒麟二头',
       targetReps: 12, unit: '个', cardio: false, exhaustFrom: 9,
-      tip: '单边 20KG 重哑铃！踩准光环轻点孤立弯举！',
-      exhaustTip: '🔥 20KG 胳膊快炸了！踩点后再连点咬牙举过顶！',
-      perfects: ['20KG二头炸裂!', '麒麟臂 +1!', '孤立发力满分!', '泵感爆棚!'],
-      goods: ['20KG很稳!', '弯举漂亮!', '二头充血!'],
-      thoughts: ['单边20KG才刚热身呢!', '别晃腰！二头给我孤立发力!', '要是我是你我就不练了，但我得练😈', '青筋爆出来了，再来两个!']
+      tip: '左右交替踩光环！节奏从慢到快，重合瞬间轻点！',
+      exhaustTip: '🔥 最后 3 个力竭粘滞！踩点卡住后疯狂多点冲顶！',
+      perfects: ['S.PERFECT!', '20KG二头炸裂!', '麒麟臂 +1!', '泵感爆棚!'],
+      goods: ['GREAT!', '20KG很稳!', '二头充血!'],
+      thoughts: ['单边20KG才刚热身，节奏要加快了！', '左右交替别断连P！', '要是我是你我就不练了，但我得练😈', '最后几个卡粘滞点，狂点给我顶起来!']
     },
     {
       id: 'legext', name: '80KG腿屈伸', shortName: '腿屈伸', emoji: '🦵', muscle: '刀刻股四',
@@ -916,7 +918,11 @@
     sticking: { active: false, tapsLeft: 0, tapsNeed: 0, progress: 0, side: 1 },
 
     squat: { holding: false, depth: 0, bounce: 0, dizzy: 0, enteredSweet: false, tickAcc: 0 },
-    dumbbell: { ring: 1.0, speed: 0.9, side: 1, curlL: 0, curlR: 0, curlTargetL: 0, curlTargetR: 0, hitCooldown: 0, glowSide: 0, glowTimer: 0 },
+    dumbbell: {
+      ring: 1.0, speed: 0.88, side: 1, curlL: 0, curlR: 0, curlTargetL: 0, curlTargetR: 0,
+      hitCooldown: 0, glowSide: 0, glowTimer: 0, pCombo: 0,
+      judge: { text: '', sub: '', color: '#FFE066', timer: 0, scale: 1 }
+    },
     legext: { progress: 0, target: 0, swiping: false, startY: 0, startTime: 0, peakHold: 0, quadFlash: 0 },
     bench: { height: 0.1, vel: 0, lockoutHold: 0, flex: 0, pushFlash: 0, inStickZone: false },
     stair: { speed: 4.8, nextFoot: 'L', stepCycle: 0, targetCycle: 0, stumble: 0, breathAcc: 0 }
@@ -1194,8 +1200,8 @@
     if (dbBtn) {
       dbBtn.classList.toggle('stick-burst', sk.active);
       dbBtn.innerHTML = sk.active
-        ? `💢 20KG 胳膊抖了！猛点举过顶 (${sk.tapsLeft})`
-        : (isExhaustedZone() ? '🔥 20KG 力竭冲刺 · 踩准光环点击！' : '💪 踩准光环 · 20KG 孤立弯举！');
+        ? `💢 20KG 粘滞卡住了！狂点冲顶 (${sk.tapsLeft})`
+        : (isExhaustedZone() ? '🔥 极速力竭 · 左右踩光环猛点！' : '💪 左右交替踩光环 · 20KG 弯举！');
     }
     const lePad = document.getElementById('pad-legext');
     if (lePad) {
@@ -1223,7 +1229,11 @@
 
     const ex = EXERCISES[idx];
     state.squat = { holding: false, depth: 0, bounce: 0, dizzy: 0, enteredSweet: false, tickAcc: 0 };
-    state.dumbbell = { ring: 1.0, speed: 0.9, side: 1, curlL: 0, curlR: 0, curlTargetL: 0, curlTargetR: 0, hitCooldown: 0, glowSide: 0, glowTimer: 0 };
+    state.dumbbell = {
+      ring: 1.0, speed: 0.88, side: 1, curlL: 0, curlR: 0, curlTargetL: 0, curlTargetR: 0,
+      hitCooldown: 0, glowSide: 0, glowTimer: 0, pCombo: 0,
+      judge: { text: '', sub: '', color: '#FFE066', timer: 0, scale: 1 }
+    };
     state.legext = { progress: 0, target: 0, swiping: false, startY: 0, startTime: 0, peakHold: 0, quadFlash: 0 };
     state.bench = { height: 0.1, vel: 0, lockoutHold: 0, flex: 0, pushFlash: 0, inStickZone: false };
     state.stair = { speed: 4.8, nextFoot: 'L', stepCycle: 0, targetCycle: 0, stumble: 0, breathAcc: 0 };
@@ -1272,7 +1282,7 @@
     } else if (exId === 'dumbbell') {
       const btn = document.createElement('button');
       btn.className = 'big-pad mint'; btn.id = 'pad-dumbbell';
-      btn.innerHTML = '💪 踩准光环 · 20KG 孤立弯举！';
+      btn.innerHTML = '💪 左右交替踩光环 · 20KG 弯举！';
       btn.addEventListener('pointerdown', (e) => { e.preventDefault(); onDumbbellTap(); });
       area.appendChild(btn);
     } else if (exId === 'legext') {
@@ -1354,35 +1364,84 @@
     } else if (d > 0.2) registerMiss('蹲太浅啦!', 270, 380);
   }
 
-  /* ---- 1. 20KG Dumbbell Curl ---- */
+  /* ---- 1. 20KG Dumbbell Curl — Left/Right Rhythm Ring (Slow->Fast Ramp + QQ炫舞 5-Tier Scoring + Exhaustion Multi-Tap Sticking!) ---- */
+  function setDumbbellJudge(text, sub, color) {
+    state.dumbbell.judge = { text, sub, color, timer: 0.82, scale: 1.48 };
+  }
+
   function onDumbbellTap() {
     if (state.screen !== 'playing' || state.paused || state.pausedBanner > 0 || state.setDoneDelay > 0) return;
     SFX.unlock();
     const db = state.dumbbell;
+
+    // Last 3 reps sticking point: tap rapidly 3 -> 4 -> 5 times to break through!
     if (state.sticking.active) {
       const side = state.sticking.side;
+      const ax = side === 1 ? 372 : 168;
       punchStickingPoint(() => {
-        if (side === 1) db.curlTargetR = 1.1; else db.curlTargetL = 1.1;
+        if (side === 1) db.curlTargetR = 1.12; else db.curlTargetL = 1.12;
         db.glowSide = side; db.glowTimer = 0.45; db.side *= -1; db.ring = 1.0;
-        completeRep('perfect', 22, '💥 20KG 冲顶!! 突破力竭!', side === 1 ? 372 : 168, 335, true);
+        db.pCombo++;
+        setDumbbellJudge('S.PERFECT!', db.pCombo >= 2 ? `🔥 突破粘滞 · 连P ×${db.pCombo}` : '🔥 20KG 冲顶成功!', '#FFE066');
+        completeRep('perfect', 26, '💥 20KG 冲顶!! 突破力竭!', ax, 340, true);
       });
       return;
     }
+
     if (db.hitCooldown > 0) return;
-    db.hitCooldown = 0.14;
-    const exLv = exhaustLevel(), dist = Math.abs(db.ring - 0.30), activeX = db.side === 1 ? 372 : 168;
-    if (dist <= (exLv > 0 ? 0.19 : 0.23)) {
+    db.hitCooldown = 0.11;
+    const exLv = exhaustLevel();
+    const dist = Math.abs(db.ring - 0.30);
+    const activeX = db.side === 1 ? 372 : 168;
+
+    // Smooth slow -> fast speed curve across reps 0..11!
+    const nextSpeed = () => Math.min(1.88, 0.88 + state.setReps * 0.088);
+
+    if (dist <= 0.28) {
+      // Every single rep in the last 3 (reps 9, 10, 11 -> 10/12, 11/12, 12/12) triggers a real multi-tap sticking point (3 -> 4 -> 5 taps)!
       if (exLv > 0) {
-        if (db.side === 1) db.curlTargetR = 0.52; else db.curlTargetL = 0.52;
-        enterStickingPoint(1 + Math.min(3, exLv), db.side); return;
+        if (db.side === 1) db.curlTargetR = 0.54; else db.curlTargetL = 0.54;
+        db.speed = nextSpeed();
+        enterStickingPoint(2 + exLv, db.side);
+        return;
       }
-      const isPerf = dist <= (exLv > 0 ? 0.095 : 0.115);
-      if (db.side === 1) db.curlTargetR = isPerf ? 1.05 : 0.86; else db.curlTargetL = isPerf ? 1.05 : 0.86;
-      db.glowSide = db.side; db.glowTimer = 0.35;
-      spawnRipple(activeX, 438, isPerf ? '#FFE066' : '#6FFFE9', isPerf ? 98 : 80);
-      db.side *= -1; db.ring = 1.0; db.speed = Math.min(1.42, 0.9 + state.setReps * 0.032);
-      completeRep(isPerf ? 'perfect' : 'good', isPerf ? 18 : 13, pick(isPerf ? EXERCISES[1].perfects : EXERCISES[1].goods), activeX, 345, false);
-    } else registerMiss('节奏歪了!', activeX, 370);
+
+      if (dist <= 0.068) {
+        db.pCombo++;
+        if (db.side === 1) db.curlTargetR = 1.12; else db.curlTargetL = 1.12;
+        db.glowSide = db.side; db.glowTimer = 0.40;
+        spawnRipple(activeX, 438, '#FFE066', 108);
+        spawnSparkles(activeX, 438, 10, '#FFE066');
+        setDumbbellJudge('S.PERFECT!', db.pCombo >= 2 ? `✨ 连P ×${db.pCombo}` : '✨ 完美踩点!', '#FFE066');
+        db.side *= -1; db.ring = 1.0; db.speed = nextSpeed();
+        completeRep('perfect', 26, '✨ S.PERFECT!', activeX, 345, false);
+      } else if (dist <= 0.13) {
+        db.pCombo++;
+        if (db.side === 1) db.curlTargetR = 1.04; else db.curlTargetL = 1.04;
+        db.glowSide = db.side; db.glowTimer = 0.35;
+        spawnRipple(activeX, 438, '#FFD166', 94);
+        setDumbbellJudge('PERFECT!', db.pCombo >= 2 ? `💛 连P ×${db.pCombo}` : '💛 精准合拍!', '#FFD166');
+        db.side *= -1; db.ring = 1.0; db.speed = nextSpeed();
+        completeRep('perfect', 20, 'PERFECT!', activeX, 345, false);
+      } else if (dist <= 0.21) {
+        db.pCombo = 0;
+        if (db.side === 1) db.curlTargetR = 0.90; else db.curlTargetL = 0.90;
+        spawnRipple(activeX, 438, '#6FFFE9', 82);
+        setDumbbellJudge('GREAT', '💚 节奏不错!', '#6FFFE9');
+        db.side *= -1; db.ring = 1.0; db.speed = nextSpeed();
+        completeRep('good', 15, 'GREAT!', activeX, 345, false);
+      } else {
+        db.pCombo = 0;
+        if (db.side === 1) db.curlTargetR = 0.78; else db.curlTargetL = 0.78;
+        setDumbbellJudge('GOOD', '💙 差点完美!', '#63B3ED');
+        db.side *= -1; db.ring = 1.0; db.speed = nextSpeed();
+        completeRep('good', 10, 'GOOD', activeX, 345, false);
+      }
+    } else {
+      db.pCombo = 0;
+      setDumbbellJudge('MISS', '💔 节奏歪了!', '#FF6B6B');
+      registerMiss('MISS!', activeX, 370);
+    }
   }
 
   /* ---- 2. Seated Leg Extension (坐姿腿屈伸) ---- */
@@ -1769,16 +1828,21 @@
       } else sq.depth = Math.max(0, sq.depth - dt * 3.2);
     } else if (ex.id === 'dumbbell') {
       const db = state.dumbbell; db.hitCooldown = Math.max(0, db.hitCooldown - dt);
+      if (db.judge.timer > 0) {
+        db.judge.timer -= dt;
+        db.judge.scale += (1 - db.judge.scale) * Math.min(1, dt * 18);
+      }
       if (state.sticking.active) {
-        const tgt = lerp(0.48, 0.92, state.sticking.progress);
+        const tgt = lerp(0.50, 0.96, state.sticking.progress);
         if (state.sticking.side === 1) db.curlTargetR = tgt; else db.curlTargetL = tgt;
       } else {
         db.curlTargetL = Math.max(0, db.curlTargetL - dt * 3.0);
         db.curlTargetR = Math.max(0, db.curlTargetR - dt * 3.0);
-        db.ring -= dt * (db.speed + exLv * 0.11);
-        if (db.ring <= 0.06) {
-          db.ring = 1.0; db.side *= -1;
-          if (state.combo > 0) { state.combo = 0; updateHudDynamic(); spawnPopup('漏拍啦!', db.side === 1 ? 168 : 372, 385, '#FF8E8E', 22); }
+        db.ring -= dt * db.speed;
+        if (db.ring <= 0.04) {
+          db.ring = 1.0; db.side *= -1; db.pCombo = 0;
+          setDumbbellJudge('MISS', '💔 漏拍啦!', '#FF6B6B');
+          if (state.combo > 0) { state.combo = 0; updateHudDynamic(); spawnPopup('MISS!', db.side === 1 ? 168 : 372, 385, '#FF8E8E', 22); }
         }
       }
       db.curlL += (db.curlTargetL - db.curlL) * Math.min(1, dt * 18);
@@ -2072,39 +2136,36 @@
       }
     }
 
-    // FITTED BLACK ATHLETIC SHORTS LEG SLEEVE (Clean tight hip root — zero bare hip notch and zero rear bulge!)
+    // FITTED BLACK ATHLETIC SHORTS LEG SLEEVE (Exact 1:1 hip cap centered at (0,0) — 0% bare butt leak & 0% rear bulge!)
     const shortsFrac = opts.shortsFrac ?? 0.44;
     if (shortsFrac > 0) {
-      const sStart = -rHip * 0.55;
       const sEnd = thLen * shortsFrac;
-      const wTop = rHip + 2.5;
+      const wTop = rHip + 2.2;
       const wHem = lerp(rHip, rKnee, shortsFrac) + 5.0;
       const sBase = opts.darken ? '#1E2027' : '#2B2D35';
       const sHi   = opts.darken ? '#282B34' : '#3B3E49';
 
       ctx.fillStyle = sBase;
       ctx.beginPath();
-      ctx.moveTo(sStart, -wTop);
+      ctx.arc(0, 0, wTop, Math.PI * 0.5, Math.PI * 1.5);
       ctx.lineTo(sEnd, -wHem);
       ctx.quadraticCurveTo(sEnd + 4.0, 0, sEnd, wHem);
-      ctx.lineTo(sStart, wTop);
-      ctx.quadraticCurveTo(sStart - 8, 0, sStart, -wTop);
       ctx.closePath();
       ctx.fill();
 
       // Subtle fabric highlight fold along upper thigh
       ctx.fillStyle = sHi;
       ctx.beginPath();
-      ctx.ellipse((sStart + sEnd) * 0.56, -wHem * 0.40, (sEnd - sStart) * 0.32, 4.0, 0, 0, Math.PI * 2);
+      ctx.ellipse(sEnd * 0.50, -wHem * 0.40, sEnd * 0.34, 4.0, 0, 0, Math.PI * 2);
       ctx.fill();
 
-      // Crisp dark outline on outer sleeve edges + curved hem (leaving hip root open to blend seamlessly into waistband!)
+      // Crisp dark outline on outer sleeve edges + curved hem (leaving hip top open to blend seamlessly into waistband!)
       ctx.strokeStyle = '#1E1815'; ctx.lineWidth = 3.8; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
       ctx.beginPath();
-      ctx.moveTo(sStart + 5, -wTop);
+      ctx.moveTo(0, -wTop);
       ctx.lineTo(sEnd, -wHem);
       ctx.quadraticCurveTo(sEnd + 4.0, 0, sEnd, wHem);
-      ctx.lineTo(sStart + 5, wTop);
+      ctx.lineTo(0, wTop);
       ctx.stroke();
     }
     ctx.restore();
@@ -2306,7 +2367,7 @@
     ctx.fillStyle = '#E2E8F0'; ctx.fillRect(shiftX * 0.6 - 2, 13, 2.2, 7);
 
     // 6. Seamless Athletic Waistband + Pelvis Fill (Zero "fanny-pack" or bare hip gap — merges invisibly into thigh sleeves!)
-    const pelvisBotY = waistY + (view === 'front' ? 28 : (view === 'stair' ? 21 : 22));
+    const pelvisBotY = waistY + (view === 'front' ? 28 : (view === 'stair' ? 21 : 27));
     const pelW = (view === 'front' ? waistW + 3 : (view === 'stair' ? waistW : waistW + 1));
     ctx.fillStyle = '#2B2D35';
     ctx.beginPath();
@@ -2545,31 +2606,70 @@
     drawTanHead(cx, torsoTopY - 34, (db.curlR - db.curlL) * 0.10, 1.0);
     drawThoughtBubble(cx, torsoTopY - 40);
 
-    // Beat Ring
-    const rx = cx + (state.sticking.active ? state.sticking.side : db.side) * 102, ry = 438, targetR = 46;
+    // Left <-> Right Alternating Neon Rhythm Ring (Slow->Fast + QQ炫舞 5-Tier Judgment + Multi-Tap Sticking Burst!)
+    const activeSide = state.sticking.active ? state.sticking.side : db.side;
+    const rx = cx + activeSide * 104, ry = 434, targetR = 46;
     ctx.save();
     if (state.sticking.active) {
-      ctx.beginPath(); ctx.arc(rx, ry, targetR + Math.sin(state.t * 36) * 5, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(255, 61, 87, 0.35)'; ctx.fill();
-      ctx.lineWidth = 7; ctx.strokeStyle = '#FFE066'; ctx.stroke();
+      const pulseR = targetR + Math.sin(state.t * 38) * 5;
+      const g = ctx.createRadialGradient(rx - 10, ry - 12, 6, rx, ry, pulseR);
+      g.addColorStop(0, '#FFE066'); g.addColorStop(0.55, '#FF3D57'); g.addColorStop(1, '#B5179E');
+      ctx.globalAlpha = 0.92;
+      ctx.beginPath(); ctx.arc(rx, ry, pulseR, 0, Math.PI * 2); ctx.fillStyle = g; ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 6.5; ctx.strokeStyle = '#FFE066'; ctx.stroke();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = '#2B1E16';
+      ctx.beginPath(); ctx.arc(rx, ry, pulseR + 3, 0, Math.PI * 2); ctx.stroke();
       ctx.fillStyle = '#FFE066'; ctx.font = '900 20px "Microsoft YaHei", sans-serif'; ctx.textAlign = 'center';
       ctx.lineWidth = 5; ctx.strokeStyle = '#2B1E16'; ctx.strokeText(`猛点×${state.sticking.tapsLeft}`, rx, ry + 7);
       ctx.fillText(`猛点×${state.sticking.tapsLeft}`, rx, ry + 7);
     } else {
-      const outerR = targetR + (db.ring - 0.30) * 125;
+      const outerR = targetR + (db.ring - 0.30) * 135;
+      const inSweet = Math.abs(db.ring - 0.30) <= 0.125;
+      // Glossy translucent rhythm pad (Cyan on Left arm, Pink-Gold on Right arm!)
+      const g = ctx.createRadialGradient(rx - 12, ry - 14, 6, rx, ry, targetR);
+      g.addColorStop(0, 'rgba(255,255,255,0.88)');
+      g.addColorStop(0.35, activeSide < 0 ? 'rgba(111,255,233,0.75)' : 'rgba(255,156,238,0.75)');
+      g.addColorStop(1, activeSide < 0 ? 'rgba(0,150,199,0.78)' : 'rgba(157,78,221,0.78)');
       ctx.beginPath(); ctx.arc(rx, ry, targetR, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(255, 209, 102, 0.22)'; ctx.fill();
-      ctx.lineWidth = 6; ctx.strokeStyle = '#FFD166'; ctx.stroke();
-      if (outerR > 8) {
-        const inSweet = Math.abs(db.ring - 0.30) <= 0.11;
+      ctx.fillStyle = g; ctx.fill();
+      ctx.lineWidth = inSweet ? 6.5 : 4.5;
+      ctx.strokeStyle = inSweet ? '#FFE066' : '#FFFFFF'; ctx.stroke();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = '#2B1E16';
+      ctx.beginPath(); ctx.arc(rx, ry, targetR + 2.5, 0, Math.PI * 2); ctx.stroke();
+
+      if (outerR > 10) {
         ctx.beginPath(); ctx.arc(rx, ry, outerR, 0, Math.PI * 2);
-        ctx.lineWidth = inSweet ? 8 : 5; ctx.strokeStyle = inSweet ? '#6FFFE9' : '#FFFFFF'; ctx.stroke();
+        ctx.lineWidth = inSweet ? 8 : 5;
+        ctx.strokeStyle = inSweet ? '#FFE066' : '#FFFFFF'; ctx.stroke();
       }
       ctx.font = '900 18px "Microsoft YaHei", sans-serif'; ctx.textAlign = 'center';
-      ctx.lineWidth = 5; ctx.strokeStyle = '#2B1E16'; ctx.strokeText('轻点!', rx, ry + 6);
-      ctx.fillStyle = '#FFFFFF'; ctx.fillText('轻点!', rx, ry + 6);
+      ctx.lineWidth = 5; ctx.strokeStyle = '#2B1E16';
+      const lbl = activeSide < 0 ? '左臂!' : '右臂!';
+      ctx.strokeText(lbl, rx, ry + 6);
+      ctx.fillStyle = '#FFFFFF'; ctx.fillText(lbl, rx, ry + 6);
     }
     ctx.restore();
+
+    // QQ炫舞 5-Tier Judgment Banner (S.PERFECT! / PERFECT! / GREAT / GOOD / MISS + 连P!)
+    if (db.judge.timer > 0 && db.judge.text) {
+      const jd = db.judge;
+      ctx.save();
+      ctx.globalAlpha = Math.min(1, jd.timer * 2.4);
+      ctx.translate(270, 226);
+      ctx.scale(jd.scale, jd.scale);
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = '900 32px "Segoe UI", "Microsoft YaHei", sans-serif';
+      ctx.lineWidth = 7; ctx.strokeStyle = '#2B1E16'; ctx.lineJoin = 'round';
+      ctx.strokeText(jd.text, 0, 0);
+      ctx.fillStyle = jd.color; ctx.fillText(jd.text, 0, 0);
+      if (jd.sub) {
+        ctx.font = '900 15px "Microsoft YaHei", sans-serif';
+        ctx.lineWidth = 4.5; ctx.strokeText(jd.sub, 0, 27);
+        ctx.fillStyle = '#FFF9DB'; ctx.fillText(jd.sub, 0, 27);
+      }
+      ctx.restore();
+    }
   }
 
   /* ---- 2. 80KG Seated Leg Extension (3/4 Continuous Quads + Real Seat Grip + ALL 6 LIVE EXPRESSIONS!) ---- */
